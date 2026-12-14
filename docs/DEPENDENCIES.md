@@ -6,8 +6,8 @@ This document describes all dependencies of NuciNotifications.Client, their role
 
 | Package | Version | Purpose | Transitive Dependencies |
 |---------|---------|---------|------------------------|
-| `Microsoft.Extensions.DependencyInjection.Abstractions` | 11.0.0 | DI abstractions (`IServiceCollection`, `IServiceProvider`) | `Microsoft.Extensions.DependencyInjection` |
-| `Microsoft.Extensions.Options.ConfigurationExtensions` | 11.0.0 | Configuration binding (`services.Configure<TOptions>`, `IOptions<T>`) | `Microsoft.Extensions.Options`, `Microsoft.Extensions.Configuration.Binder` |
+| `Microsoft.Extensions.DependencyInjection.Abstractions` | 11.0.1 | DI abstractions (`IServiceCollection`, `IServiceProvider`) | `Microsoft.Extensions.DependencyInjection` |
+| `Microsoft.Extensions.Options.ConfigurationExtensions` | 11.0.1 | Configuration binding (`services.Configure<TOptions>`, `IOptions<T>`) | `Microsoft.Extensions.Options`, `Microsoft.Extensions.Configuration.Binder` |
 | `NuciAPI.Client` | 1.2.4 | HTTP client, request/response base classes, HMAC signing integration | See below |
 
 ## Transitive Dependencies (via NuciAPI.Client 1.2.4)
@@ -41,9 +41,9 @@ This document describes all dependencies of NuciNotifications.Client, their role
 
 ```
 NuciNotifications.Client (net10.0)
-├── Microsoft.Extensions.DependencyInjection.Abstractions (11.0.0)
+├── Microsoft.Extensions.DependencyInjection.Abstractions (11.0.1)
 │   └── Microsoft.Extensions.DependencyInjection
-├── Microsoft.Extensions.Options.ConfigurationExtensions (11.0.0)
+├── Microsoft.Extensions.Options.ConfigurationExtensions (11.0.1)
 │   ├── Microsoft.Extensions.Options
 │   └── Microsoft.Extensions.Configuration.Binder
 └── NuciAPI.Client (1.2.4)
@@ -60,7 +60,7 @@ NuciNotifications.Client (net10.0)
 
 - **NuciAPI.Client 1.2.4** requires **NuciAPI 3.6.2** and **NuciSecurity.HMAC 4.1.4**
 - **NuciSecurity.HMAC 4.1.4** requires **NuciExtensions 6.0.0**, matching the version brought by **NuciAPI.Client 1.2.4**
-- **Microsoft.Extensions.* 11.0.0** resolves against the **net10.0** target framework
+- **Microsoft.Extensions.* 11.0.1** resolves against the **net10.0** target framework
 - **Microsoft.AspNetCore.WebUtilities 10.0.13**, brought transitively, is compatible with net10.0
 
 ## Security-Critical Dependencies
@@ -90,8 +90,8 @@ NuciNotifications.Client (net10.0)
 
 From `NuciNotifications.Client.csproj`:
 ```xml
-<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
-<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" />
+<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.1" />
 <PackageReference Include="NuciAPI.Client" Version="1.2.4" />
 ```
 
@@ -112,8 +112,8 @@ From `NuciNotifications.Client.csproj`:
 
 | Dependency | Current | Latest (as of 2026) | Notes |
 |------------|---------|---------------------|-------|
-| Microsoft.Extensions.DependencyInjection.Abstractions | 11.0.0 | Check NuGet | Align with net10.0 |
-| Microsoft.Extensions.Options.ConfigurationExtensions | 11.0.0 | Check NuGet | Align with net10.0 |
+| Microsoft.Extensions.DependencyInjection.Abstractions | 11.0.1 | Check NuGet | Align with net10.0 |
+| Microsoft.Extensions.Options.ConfigurationExtensions | 11.0.1 | Check NuGet | Align with net10.0 |
 | NuciAPI.Client | 1.2.4 | Check NuGet | Breaking changes possible |
 | NuciAPI | 3.6.2 (transitive) | Check NuGet | Coupled with NuciAPI.Client |
 | NuciSecurity.HMAC | 4.1.4 (transitive) | Check NuGet | Coupled with NuciAPI |
