@@ -16,6 +16,7 @@ namespace NuciNotifications.Client.ArchitectureTests
         private static IEnumerable<string> TestSourcePrefixes =>
         [
             ArchitectureResources.UnitTestSourcePrefix,
+            ArchitectureResources.IntegrationTestSourcePrefix,
             ArchitectureResources.ArchitectureTestSourcePrefix
         ];
 

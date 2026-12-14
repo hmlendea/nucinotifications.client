@@ -255,7 +255,7 @@ dotnet test NuciNotifications.Client.slnx --no-build
 
 ### Continuous Integration
 
-The [.NET workflow](.github/workflows/dotnet.yml) restores, builds, and tests on pushes and pull requests to `master`. The commands above reproduce those principal checks. Unit tests use a mock transport; no live API is required.
+The [.NET workflow](.github/workflows/dotnet.yml) restores, builds, and tests on pushes and pull requests to `master`. The commands above reproduce those principal checks. Unit and integration tests use a stubbed transport; no live API is required.
 
 ### Release
 
@@ -285,7 +285,7 @@ Publishing a GitHub release activates both packaging workflows. They derive the 
 
 ## 🗂️ Project Structure
 
-The [solution](NuciNotifications.Client.slnx) contains the library, its architecture tests, and its unit tests.
+The [solution](NuciNotifications.Client.slnx) contains the library, its architecture tests, its integration tests, and its unit tests.
 
 ### Projects and Packages
 
@@ -293,6 +293,7 @@ The [solution](NuciNotifications.Client.slnx) contains the library, its architec
 |---------|------|---------|
 | [Client project](NuciNotifications.Client/NuciNotifications.Client.csproj) | .NET 10 library | Notification facade and request contracts |
 | [Architecture-test project](NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj) | NUnit fitness tests | Dependency boundaries, project/solution rules, source conventions |
+| [Integration-test project](NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj) | NUnit tests | End-to-end dispatch, signing, HTTP error statuses, and configuration composition over a stubbed transport |
 | [Unit-test project](NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj) | NUnit tests | Validation, signing, transport, and configuration checks |
 
 ### Directories

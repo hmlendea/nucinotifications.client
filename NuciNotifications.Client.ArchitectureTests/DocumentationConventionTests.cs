@@ -142,6 +142,9 @@ namespace NuciNotifications.Client.ArchitectureTests
                 ArchitectureResources.UnitTestSourcePrefix,
                 "NuciNotifications.Client.UnitTests"));
             files.AddRange(GetSourceRepositoryPaths(
+                ArchitectureResources.IntegrationTestSourcePrefix,
+                "NuciNotifications.Client.IntegrationTests"));
+            files.AddRange(GetSourceRepositoryPaths(
                 ArchitectureResources.ArchitectureTestSourcePrefix,
                 "NuciNotifications.Client.ArchitectureTests"));
 

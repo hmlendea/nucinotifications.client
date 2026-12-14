@@ -68,6 +68,7 @@ namespace NuciNotifications.Client.ArchitectureTests
             {
                 "NuciNotifications.Client/NuciNotifications.Client.csproj",
                 "NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj",
+                "NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj",
                 "NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj"
             }));
         }

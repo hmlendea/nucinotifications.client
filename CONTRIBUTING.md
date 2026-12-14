@@ -78,6 +78,9 @@ dotnet test NuciNotifications.Client.slnx
 # Run the unit test suite
 dotnet test NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj
 
+# Run the integration test suite
+dotnet test NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj
+
 # Run the architecture and convention tests
 dotnet test NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj
 ```

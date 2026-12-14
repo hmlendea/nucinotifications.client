@@ -14,12 +14,15 @@ namespace NuciNotifications.Client.ArchitectureTests
 
         private static string UnitTestProjectPath => "NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj";
 
+        private static string IntegrationTestProjectPath => "NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj";
+
         private static string ArchitectureTestProjectPath => "NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj";
 
         private static IEnumerable<string> ProjectPaths =>
         [
             ProductionProjectPath,
             UnitTestProjectPath,
+            IntegrationTestProjectPath,
             ArchitectureTestProjectPath
         ];
 
@@ -67,6 +70,7 @@ namespace NuciNotifications.Client.ArchitectureTests
         }
 
         [TestCase("NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj")]
+        [TestCase("NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj")]
         [TestCase("NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj")]
         public void GivenTestProjects_WhenLoaded_ThenTheTestFlagsAreDeclared(string projectPath)
         {
@@ -114,6 +118,7 @@ namespace NuciNotifications.Client.ArchitectureTests
                 "The production project must not declare InternalsVisibleTo.");
 
         [TestCase("NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj")]
+        [TestCase("NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj")]
         [TestCase("NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj")]
         public void GivenTestProjects_WhenLoaded_ThenTheyReferenceTheProductionProject(string projectPath)
             => Assert.That(
