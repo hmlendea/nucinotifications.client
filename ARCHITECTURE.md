@@ -220,7 +220,9 @@ Results are published to the [Security](https://github.com/hmlendea/nucinotifica
 
 The [unit-test project](NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj) uses NUnit, FluentAssertions, and Moq. Tests cover public overloads, settings binding, DTO validation, transport invocation, error translation, attachment limits, signing, tampering, and JSON round trips. Mock-based tests do not prove live API delivery, server payload limits, or deployed server compatibility.
 
-The [architecture-test project](NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj) uses NUnit, ArchUnit.NET, and Roslyn. It enforces the dependency boundaries, project and solution conventions, and C# source conventions on the production, unit-test, and architecture-test sources.
+The [integration-test project](NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj) uses NUnit, FluentAssertions, and a stubbed `HttpMessageHandler` behind the real `NuciApiClient` transport. Tests cover end-to-end dispatch and serialisation, HMAC signing and ordering, attachment shapes, header construction, every documented HTTP error status, malformed and empty response bodies, transport failures, concurrency, base-URL composition, and DI configuration binding. Stubbed responses do not prove live API delivery or deployed server compatibility.
+
+The [architecture-test project](NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj) uses NUnit, ArchUnit.NET, and Roslyn. It enforces the dependency boundaries, project and solution conventions, and C# source conventions on the production, unit-test, integration-test, and architecture-test sources.
 
 Execute the principal automated verification with:
 
@@ -252,6 +254,7 @@ The settings helper does not register a notification client. Substitute implemen
 | Facade and composition | [Client directory](NuciNotifications.Client/) |
 | Request contracts | [Requests directory](NuciNotifications.Client/Requests/) |
 | Configuration | [Configuration directory](NuciNotifications.Client/Configuration/) |
+| Verification | [Integration tests](NuciNotifications.Client.IntegrationTests/) |
 | Verification | [Unit tests](NuciNotifications.Client.UnitTests/) |
 | Fitness rules | [Architecture tests](NuciNotifications.Client.ArchitectureTests/) |
 

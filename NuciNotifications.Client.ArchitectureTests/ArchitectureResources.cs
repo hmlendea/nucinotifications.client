@@ -12,6 +12,8 @@ namespace NuciNotifications.Client.ArchitectureTests
 
         public static string UnitTestSourcePrefix => "UnitTestSources/";
 
+        public static string IntegrationTestSourcePrefix => "IntegrationTestSources/";
+
         public static string ArchitectureTestSourcePrefix => "ArchitectureTestSources/";
 
         public static string RepositoryFilePrefix => "RepositoryFiles/";
@@ -22,6 +24,7 @@ namespace NuciNotifications.Client.ArchitectureTests
         [
             ProductionSourcePrefix,
             UnitTestSourcePrefix,
+            IntegrationTestSourcePrefix,
             ArchitectureTestSourcePrefix
         ];
 
@@ -41,6 +44,11 @@ namespace NuciNotifications.Client.ArchitectureTests
             if (string.Equals(sourcePrefix, UnitTestSourcePrefix, StringComparison.Ordinal))
             {
                 return "NuciNotifications.Client.UnitTests";
+            }
+
+            if (string.Equals(sourcePrefix, IntegrationTestSourcePrefix, StringComparison.Ordinal))
+            {
+                return "NuciNotifications.Client.IntegrationTests";
             }
 
             if (string.Equals(sourcePrefix, ArchitectureTestSourcePrefix, StringComparison.Ordinal))

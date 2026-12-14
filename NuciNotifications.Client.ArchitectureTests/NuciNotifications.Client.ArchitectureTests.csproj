@@ -31,6 +31,9 @@
     <EmbeddedResource Include="../NuciNotifications.Client.UnitTests/**/*.cs" Exclude="../NuciNotifications.Client.UnitTests/bin/**/*.cs;../NuciNotifications.Client.UnitTests/obj/**/*.cs">
       <LogicalName>UnitTestSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
     </EmbeddedResource>
+    <EmbeddedResource Include="../NuciNotifications.Client.IntegrationTests/**/*.cs" Exclude="../NuciNotifications.Client.IntegrationTests/bin/**/*.cs;../NuciNotifications.Client.IntegrationTests/obj/**/*.cs">
+      <LogicalName>IntegrationTestSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
     <EmbeddedResource Include="../NuciNotifications.Client.ArchitectureTests/**/*.cs" Exclude="../NuciNotifications.Client.ArchitectureTests/bin/**/*.cs;../NuciNotifications.Client.ArchitectureTests/obj/**/*.cs">
       <LogicalName>ArchitectureTestSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
     </EmbeddedResource>
@@ -42,6 +45,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="../NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj">
       <LogicalName>ProjectFiles/NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj">
+      <LogicalName>ProjectFiles/NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj</LogicalName>
     </EmbeddedResource>
     <EmbeddedResource Include="../NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj">
       <LogicalName>ProjectFiles/NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj</LogicalName>

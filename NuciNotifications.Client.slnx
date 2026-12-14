@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="NuciNotifications.Client/NuciNotifications.Client.csproj" />
   <Project Path="NuciNotifications.Client.ArchitectureTests/NuciNotifications.Client.ArchitectureTests.csproj" />
+  <Project Path="NuciNotifications.Client.IntegrationTests/NuciNotifications.Client.IntegrationTests.csproj" />
   <Project Path="NuciNotifications.Client.UnitTests/NuciNotifications.Client.UnitTests.csproj" />
 </Solution>
